@@ -1,0 +1,86 @@
+# Prácticas de Simulación Fog Computing con iFogSim
+
+Este repositorio contiene una colección de prácticas para simular escenarios IoT usando iFogSim, orientadas a la investigación y docencia en computación en la niebla (Fog Computing).
+
+## Tabla de Contenidos
+- [Prerrequisitos y Guía Rápida](#prerrequisitos-y-guía-rápida)
+- [Estructura del Repositorio](#estructura-del-repositorio)
+- [Resumen de Prácticas](#resumen-de-prácticas)
+- [Resultados y Gráficas](#resultados-y-gráficas)
+- [Recursos y Ejemplos](#recursos-y-ejemplos)
+
+---
+
+## Prerrequisitos y Guía Rápida
+
+- Java JDK 8+ instalado y `JAVA_HOME` configurado.
+- IDE recomendado: Eclipse o IntelliJ, también puedes compilar por línea de comandos.
+- Importa el proyecto de iFogSim y añade las librerías necesarias (ver [Guias/Instalacion.md](Guias/Instalacion.md)).
+- Consulta la [Guía de recreación de prácticas](Practica_3/EHealth_Guia_Recreacion.md) para pasos generales de ejecución.
+
+### Ejecución rápida
+```bash
+# Compilar una simulación (ejemplo para Practica 3)
+javac -cp "lib/*" Practica_3/Simulaciones/EHealthCentralized.java
+# Ejecutar
+java -cp ".;lib/*" org.fog.test.perfeval.EHealthCentralized
+```
+
+---
+
+## Estructura del Repositorio
+
+- `Practica_X/`: Carpeta para cada práctica (1 a 7), contiene:
+  - Documentación técnica (`*.md`)
+  - Código fuente de simulación (`Simulaciones/*.java`)
+  - Diagramas y gráficos (`Imgs_PracticaX/`)
+- `DiagramasPracticas/`: Notebooks y scripts para generar gráficas comparativas.
+- `Resultados_Simulaciones.md`: Resultados y métricas de todas las prácticas.
+- `Guias/`: Guías de instalación, ejemplos y ayuda adicional.
+- `Ejemplos/`: Simulaciones extra para referencia.
+
+---
+
+## Resumen de Prácticas
+
+Cada práctica aborda un reto específico en Fog Computing y IoT:
+
+1. **Fundamentos - El Valor de la Niebla**
+   - Comparación de latencia entre nube y niebla en un hogar inteligente.
+2. **Colocación Basada en Recursos**
+   - Algoritmos para distribuir cargas en nodos fog heterogéneos.
+3. **Orquestación de Microservicios (eHealth)**
+   - Estrategias centralizadas vs distribuidas para monitoreo de pacientes.
+4. **Optimización Energética**
+   - Políticas para reducir consumo energético en agricultura de precisión.
+5. **Manejo de la Movilidad**
+   - Migración de servicios en vehículos conectados.
+6. **Aislamiento y Priorización de Recursos**
+   - Gestión de recursos y prioridades en una ciudad inteligente.
+7. **Optimización Multi-Objetivo (Capstone)**
+   - Balance entre latencia, energía y costo en una fábrica inteligente.
+
+Para detalles y pasos de ejecución, consulta la documentación dentro de cada carpeta de práctica.
+
+---
+
+## Resultados y Gráficas
+
+- Los resultados comparativos están en [Resultados_Simulaciones.md](Resultados_Simulaciones.md).
+- Las gráficas y análisis visuales se encuentran en [DiagramasPracticas/Graficas.ipynb](DiagramasPracticas/Graficas.ipynb) y en la carpeta `ImagenesGraficas/`.
+
+---
+
+## Recursos y Ejemplos
+
+- Guías de instalación y uso en [Guias/](Guias/).
+- Ejemplos adicionales en [Ejemplos/](Ejemplos/).
+- Diagramas explicativos en cada carpeta de práctica.
+
+---
+
+## Sobre iFogSim
+
+[iFogSim](https://github.com/Cloudslab/iFogSim) es un simulador para modelar y analizar arquitecturas de computación en la niebla y la nube. Puedes adaptar las prácticas para otros escenarios IoT modificando la topología, los módulos y las políticas de colocación.
+
+---
